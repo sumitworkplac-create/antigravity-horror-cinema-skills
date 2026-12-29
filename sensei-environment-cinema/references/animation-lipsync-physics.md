@@ -38,7 +38,7 @@
 ---
 
 ## 4. 15–20 Minute Episodic Rendering Pipeline (Blender + Unity Option)
-- **Target Specs:** 24 fps (`21,600 frames` = 15 min, `28,800 frames` = 20 min), `1920x1080` (or `3840x2160`), `Filmic` or `AgX` color management with `Medium High Contrast`.
+- **Target Specs (Default 16:9):** Aspect ratio **`16:9` (`1920x1080` Full HD or `3840x2160` 4K UHD, pixel aspect `1:1`)**, 24 fps (`21,600 frames` = 15 min, `28,800 frames` = 20 min), `Filmic` or `AgX` color management with `Medium High Contrast`.
 - **Chunked Rendering (Never render 25,000 frames in one blind run):**
   1. Split Part 1 into **12–18 Scene `.blend` shots** (each 45–90 seconds = 1,080–2,160 frames).
   2. Render each shot as **PNG image sequence** (`renders/ep01/shot_01/frame_####.png`) so a crash never loses progress.

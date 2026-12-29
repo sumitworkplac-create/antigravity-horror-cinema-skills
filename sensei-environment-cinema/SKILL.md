@@ -77,5 +77,5 @@ If the user does **not** want to model or AI-generate every character/prop from 
 4. Re-run `scripts/ground_check.py` across the full frame range.
 
 ### Gate 3: Pre-Render Approval (BEFORE 15–20 Min Final Render)
-1. Render fast EEVEE preview frames + verify total timeline runtime (24 fps × 15–20 min = 21,600–28,800 frames) and chunk plan (12–18 scene chunks stitched via FFmpeg).
+1. Render fast EEVEE preview frames in **16:9 aspect ratio (`1920×1080` or `3840×2160` default)** + verify total timeline runtime (24 fps × 15–20 min = 21,600–28,800 frames) and chunk plan (12–18 scene chunks stitched via FFmpeg).
 2. **STOP and ask User Approval before starting the final Cycles/EEVEE or Unity render.**

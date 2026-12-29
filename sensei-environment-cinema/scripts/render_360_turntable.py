@@ -32,6 +32,11 @@ def render_360_set(output_dir="//renders/gate2_set_360", center=(0, 0, 1.5), rad
     os.makedirs(bpy.path.abspath(output_dir), exist_ok=True)
     cam = setup_preview_camera()
     scene = bpy.context.scene
+    scene.render.resolution_x = 1920
+    scene.render.resolution_y = 1080
+    scene.render.resolution_percentage = 100
+    scene.render.pixel_aspect_x = 1.0
+    scene.render.pixel_aspect_y = 1.0
     scene.render.image_settings.file_format = "PNG"
 
     angles_deg = [0, 90, 180, 270]

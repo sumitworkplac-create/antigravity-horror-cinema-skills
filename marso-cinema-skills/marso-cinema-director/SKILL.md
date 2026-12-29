@@ -22,6 +22,7 @@ description: >
 - Run `ground_check.py` before Gate 2 and Gate 3 approvals.
 
 ## 4. 15–20 Min Rendering & Unity Option
+- **Aspect Ratio (Default):** Always default to **`16:9` (`1920×1080` Full HD or `3840×2160` 4K)** unless the user explicitly asks for another ratio.
 - **Blender:** Split into 12–18 scene chunks (45–90s each), render PNG sequences at 24 fps, stitch with FFmpeg + mixed 48 kHz audio.
 - **Unity Option:** Export `.fbx` (1 unit = 1 m, baked PBR, humanoid rig) to Unity HDRP/URP Timeline + Cinemachine for real-time rendering.
 - **Gate:** Always get explicit **User Approval** before starting the final 15–20 min render!
